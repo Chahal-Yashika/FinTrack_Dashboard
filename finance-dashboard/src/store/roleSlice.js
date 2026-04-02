@@ -1,4 +1,3 @@
-// src/store/roleSlice.js
 import { createSlice } from "@reduxjs/toolkit";
 
 const roleSlice = createSlice({

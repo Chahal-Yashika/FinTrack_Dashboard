@@ -1,4 +1,3 @@
-// src/components/Insights/InsightsPanel.jsx
 import React from "react";
 import { useSelector } from "react-redux";
 import {

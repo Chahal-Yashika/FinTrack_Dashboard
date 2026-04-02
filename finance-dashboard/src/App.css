@@ -1,13 +1,9 @@
-/* src/App.css */
 
-/* ── Reset ── */
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
-
-/* ── Google Font is loaded in index.html ── */
 :root {
   --bg-main:         #f0f2f8;
   --bg-card:         #ffffff;

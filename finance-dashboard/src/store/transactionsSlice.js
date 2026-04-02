@@ -1,4 +1,3 @@
-// src/store/transactionsSlice.js
 import { createSlice } from "@reduxjs/toolkit";
 import { transactions } from "../data/mockData";
 

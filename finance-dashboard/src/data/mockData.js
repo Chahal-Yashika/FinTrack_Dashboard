@@ -1,5 +1,3 @@
-// src/data/mockData.js
-
 export const transactions = [
   { id: 1,  date: "2024-03-01", description: "Salary",            category: "Income",       amount: 85000, type: "income"  },
   { id: 2,  date: "2024-03-02", description: "Netflix",           category: "Entertainment",amount: 649,   type: "expense" },

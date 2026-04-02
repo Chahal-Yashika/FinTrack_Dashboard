@@ -1,4 +1,4 @@
-// src/components/Dashboard/SpendingBreakdown.jsx
+
 import React from "react";
 import {
   PieChart, Pie, Cell,

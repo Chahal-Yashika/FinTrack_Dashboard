@@ -2,7 +2,7 @@
 
 A clean, interactive, and fully responsive **Personal Finance Dashboard** built with **React**, **Redux Toolkit**, and **Recharts**. Designed to help users track income, expenses, and spending patterns through an intuitive and modern UI.
 
-> Built as a frontend assignment project — focuses on component architecture, state management, role-based UI, and data visualization.
+> Built as a project — focuses on component architecture, state management, role-based UI, and data visualization.
 
 ---
 
